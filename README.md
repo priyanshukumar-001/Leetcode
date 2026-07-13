@@ -26,4 +26,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/priyanshukumar-001/Leetcode/tree/master/0015-3sum) |
+## Enumeration
+|  |
+| ------- |
+| [1291-sequential-digits](https://github.com/priyanshukumar-001/Leetcode/tree/master/1291-sequential-digits) |
 <!---LeetCode Topics End-->
