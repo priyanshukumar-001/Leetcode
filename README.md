@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshukumar-001/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## String
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/priyanshukumar-001/Leetcode/tree/master/1291-sequential-digits) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
