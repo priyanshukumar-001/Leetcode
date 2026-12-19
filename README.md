@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/0162-find-peak-element) |
 | [0283-move-zeroes](https://github.com/priyanshukumar-001/Leetcode/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshukumar-001/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/priyanshukumar-001/Leetcode/tree/master/0014-longest-common-prefix) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshukumar-001/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Trie
 |  |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/priyanshukumar-001/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/priyanshukumar-001/Leetcode/tree/master/0283-move-zeroes) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
