@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/priyanshukumar-001/Leetcode/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/priyanshukumar-001/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/priyanshukumar-001/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -75,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/priyanshukumar-001/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/priyanshukumar-001/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
