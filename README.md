@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/priyanshukumar-001/Leetcode/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/priyanshukumar-001/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/priyanshukumar-001/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/0027-remove-element) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0162-find-peak-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/0162-find-peak-element) |
 | [0540-single-element-in-a-sorted-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 ## Tree
@@ -100,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshukumar-001/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
