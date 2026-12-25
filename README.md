@@ -106,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/priyanshukumar-001/Leetcode/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
