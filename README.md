@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/priyanshukumar-001/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0162-find-peak-element](https://github.com/priyanshukumar-001/Leetcode/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/priyanshukumar-001/Leetcode/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/priyanshukumar-001/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 ## Tree
 |  |
@@ -141,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/priyanshukumar-001/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/priyanshukumar-001/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
